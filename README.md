@@ -35,7 +35,7 @@ Python, Pandas, NumPy, Scikit-learn, XGBoost, LightGBM, SHAP, Git, DVC, MLflow, 
 
 ## Feuille de route
 
-- [ ] Partie 1 — Initialisation et exploration des données
+- [x] Partie 1 — Initialisation et exploration des données
 - [ ] Partie 2 — Préparation des données
 - [ ] Partie 3 — Modèles de référence
 - [ ] Partie 4 — Modèles avancés
